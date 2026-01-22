@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jonah Williams | Portfolio</title>
+<style>
+  :root {
+    --bg-dark: #020617;
+    --bg-light: #f3f4f6;
+    --text-dark: #111827;
+    --text-light: #ffffff;
+    --accent: #3b82f6;
+    --muted-dark: #9ca3af;
+    --muted-light: #6b7280;
+  }body { margin: 0; font-family: 'Segoe UI', sans-serif; background: var(--bg-dark); color: var(--text-light); scroll-behavior: smooth; transition: background 0.3s, color 0.3s; }
+
+header { position: fixed; top: 0; left: 0; width: 100%; padding: 20px 60px; display: flex; justify-content: space-between; align-items: center; backdrop-filter: blur(6px); background: linear-gradient(to bottom, rgba(2,6,23,.85), rgba(2,6,23,.55), transparent); z-index: 1000; transition: background 0.3s; } .hero-left h1 { margin: 0; font-size: 2.2em; } .hero-left .subtitle { margin: 5px 0 0 0; color: var(--muted-dark); transition: color 0.3s; } .hero-right { display: flex; align-items: center; gap: 15px; } .btn { display: inline-block; padding: 12px 22px; background: #1f2937; color: white; text-decoration: none; border-radius: 10px; font-weight: 600; transition: transform 0.2s ease, background 0.2s ease, color 0.3s; } .btn:hover { background: #374151; transform: translateY(-2px); } .avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--muted-dark); display: flex; align-items: center; justify-content: center; font-weight: 700; cursor: pointer; transition: background 0.3s, color 0.3s; } .toggle { cursor: pointer; font-weight: 500; }
+
+section { height: 100vh; display: flex; justify-content: center; align-items: center; padding: 0 20px; box-sizing: border-box; } .section-content { text-align: center; max-width: 900px; } .section-content h2 { margin: 0; font-size: 2em; } .section-content hr { width: 80px; margin: 10px auto; border: 2px solid var(--accent); transition: border-color 0.3s; } .section-content p { margin-top: 15px; line-height: 1.6; } .section { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; } .section.visible { opacity: 1; transform: translateY(0); }
+
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.8); display: none; justify-content: center; align-items: center; z-index: 2000; } .overlay.active { display: flex; } .profile-modal { text-align: center; } .profile-modal img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 3px solid #e5e7eb; } .profile-modal h3 { margin-top: 15px; color: var(--text-light); }
+
+body[data-theme="light"] { background: var(--bg-light); color: var(--text-dark); } body[data-theme="light"] header { background: linear-gradient(to bottom, rgba(243,244,246,.85), rgba(243,244,246,.55), transparent); } body[data-theme="light"] .hero-left .subtitle { color: var(--muted-light); } body[data-theme="light"] .btn { background: #e5e7eb; color: var(--text-dark); } body[data-theme="light"] .btn:hover { background: #d1d5db; } body[data-theme="light"] .avatar { background: #d1d5db; color: var(--text-dark); } body[data-theme="light"] .section-content hr { border-color: var(--accent); } </style>
+
+</head>
+<body data-theme="dark"><header>
+  <div class="hero-left">
+    <h1>Jonah Williams Jacobs</h1>
+    <p class="subtitle">Health Informatics & IT Student | Tech Enthusiast</p>
+  </div>
+  <div class="hero-right">
+    <a href="cv.pdf" download class="btn">Download CV</a>
+    <div class="avatar" id="avatar">JW</div>
+    <div class="toggle" id="themeToggle">🌓 Switch Mode and don</div>
+  </div>
+</header><!-- Hero Section --><section class="section hero">
+  <div class="section-content">
+    <h2>About Me</h2>
+    <hr>
+    <p>I'm a Health Informatics and Information Technology student with a strong interest in how software, data, and systems shape modern healthcare. I focus on building clean, practical solutions—things that actually help people work faster, make better decisions, and reduce errors. My interests sit at the intersection of healthcare systems, databases, and front-end development. I enjoy turning complex ideas into simple interfaces, whether that's a patient record layout, a data dashboard, or a well-structured website. I'm continuously learning, experimenting, and improving my skills with the goal of contributing to reliable, user-friendly health technology solutions.</p>
+  </div>
+</section><!-- Skills Section --><section class="section">
+  <div class="section-content">
+    <h2>Skills</h2>
+    <hr>
+    <p>HTML & CSS, JavaScript, C Programming, SQL & Databases, Health Information Systems</p>
+  </div>
+</section><!-- Projects Section --><section class="section">
+  <div class="section-content">
+    <h2>Projects</h2>
+    <hr>
+    <p> Linux File Permission Management Project-Coursera Practical Project
+• Used ls -la to analyze existing file and directory permissions, Modified file access rights using chmod to meet organizational authorization requirements, Ensured correct permission levels for users, groups, and others, Strengthened understanding of Linux security principles and system integrity
+</p>
+  </div>
+</section><!-- Certificates & Degree's --><section class="section">
+  <div class="section-content">
+    <h2>Certificates & Degree's</h2>
+    <hr>
+    <p> Coursera Certificates (5 Total) — 2022–2023
+• Foundations of Cybersecurity
+• Play It Safe: Manage Security Risks
+• Connect and Protect: Networks and Network
+• Tools of the Trade: Linux and SQL
+• Assets, Threats and Vulnerabilities
+
+B.Sc. Information Technology & Health Informatics
+Federal University of Health Sciences, Ila-Orangun, Osun State
+2024 – 2029 (In Progress)
+• Current Level: 200 Level
+High School Diploma (WASSCE, NECO)
+Federal Science and Technical College, Ijebu-Imusin
+2018 – 2023
+</p>
+</div>
+</section>
+<section class="section">
+  <div class="section-content">
+    <h2>Contact Me</h2>
+    <hr>
+    <p>Email: jonahwilliams023@gmail.com</p>
+    <p>Phone: +234 704 358 6474</p>
+    <p>Linkedin: <a href="https://www.linkedin.com/in/williams-jonah-801a12292" target="_blank"> https://www.linkedin.com/in/williams-jonah-801a12292</a></p>
+  </div>
+</section>
+</section><div class="overlay" id="overlay">
+  <div class="profile-modal">
+    <img src="portrait.jpg" alt="Portrait">
+    <h3>Jonah Williams Jacobs</h3>
+  </div>
+</div><script>
+const sections = document.querySelectorAll('.section');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('visible'); });
+},{threshold:0.6});
+sections.forEach(sec => observer.observe(sec));
+
+const avatar = document.getElementById('avatar');
+const overlay = document.getElementById('overlay');
+avatar.onclick = () => overlay.classList.add('active');
+overlay.onclick = () => overlay.classList.remove('active');
+
+const toggle = document.getElementById('themeToggle');
+toggle.onclick = () => { document.body.dataset.theme = document.body.dataset.theme === 'dark' ? 'light' : 'dark'; };
+</script></body>
+</html>
